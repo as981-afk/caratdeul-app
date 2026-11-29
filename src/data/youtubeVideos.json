@@ -7,6 +7,24 @@
   },
   "videos": [
     {
+      "id": "xSFqtpPc9bY",
+      "title": "I wish you had… #JxJ #정한X조슈아 #DREAMSCAPE",
+      "description": "",
+      "publishedAt": "2026-11-29T12:00:36+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/xSFqtpPc9bY/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/xSFqtpPc9bY/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/xSFqtpPc9bY/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=xSFqtpPc9bY"
+    },
+    {
       "id": "E9MKc9e2L-k",
       "title": "[하니랑 슈아랑] EP.2 DREAMPLATE🍳 | 요리 (HANISHUA EP.2 DREAMPLATE🍳 | Cooking)",
       "description": "",

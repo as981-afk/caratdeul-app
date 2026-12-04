@@ -7,6 +7,42 @@
   },
   "videos": [
     {
+      "id": "j09nm79wD1U",
+      "title": "[SEVENTEEN’s SNAPSHOOT] EP.92 하니랑 슈아의 메이크업 시간",
+      "description": "",
+      "publishedAt": "2026-12-03T09:59:57+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/j09nm79wD1U/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/j09nm79wD1U/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/j09nm79wD1U/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=j09nm79wD1U"
+    },
+    {
+      "id": "lFoqUX27b5o",
+      "title": "파라파라나 춰야겠다 #정답행 #EP3",
+      "description": "",
+      "publishedAt": "2026-12-03T07:59:58+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/lFoqUX27b5o/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/lFoqUX27b5o/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/lFoqUX27b5o/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=lFoqUX27b5o"
+    },
+    {
       "id": "DlgSybV__10",
       "title": "[버노니 뭐하니?] 요리 학원에서 떡갈비 만들었습니다.",
       "description": "",

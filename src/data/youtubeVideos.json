@@ -7,6 +7,24 @@
   },
   "videos": [
     {
+      "id": "3QB74pJ0W-U",
+      "title": "[KUUTE MANTE] WHERE ARE WE?",
+      "description": "",
+      "publishedAt": "2026-12-07T07:59:59+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/3QB74pJ0W-U/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/3QB74pJ0W-U/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/3QB74pJ0W-U/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=3QB74pJ0W-U"
+    },
+    {
       "id": "p2yKzNQbAdY",
       "title": "🪄✨✨ #RyosukeYamada #山田涼介 #RyosukeYamada_and_JEONGHAN #SEVENTEEN #JEONGHAN",
       "description": "",

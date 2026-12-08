@@ -7,6 +7,24 @@
   },
   "videos": [
     {
+      "id": "qruneIOqXXg",
+      "title": "도겸과 정한 〈정답 없는 여행〉 EP.4 Official Clip",
+      "description": "",
+      "publishedAt": "2026-12-08T10:59:58+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/qruneIOqXXg/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/qruneIOqXXg/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/qruneIOqXXg/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=qruneIOqXXg"
+    },
+    {
       "id": "3QB74pJ0W-U",
       "title": "[KUUTE MANTE] WHERE ARE WE?",
       "description": "",

@@ -7,6 +7,42 @@
   },
   "videos": [
     {
+      "id": "V_ahByiGKZQ",
+      "title": "[DINOLOGY] ‘AUTOMATIC’ Performance Film Behind",
+      "description": "",
+      "publishedAt": "2026-12-11T13:00:42+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/V_ahByiGKZQ/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/V_ahByiGKZQ/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/V_ahByiGKZQ/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=V_ahByiGKZQ"
+    },
+    {
+      "id": "PFzYsXxrkUI",
+      "title": "42.195m 완주 신화 이석민 선수 #정답행 #EP4",
+      "description": "",
+      "publishedAt": "2026-12-11T10:59:55+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/PFzYsXxrkUI/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/PFzYsXxrkUI/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/PFzYsXxrkUI/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=PFzYsXxrkUI"
+    },
+    {
       "id": "2Uih0Fux5Ak",
       "title": "임정한 작가 #정답행 #EP4",
       "description": "",

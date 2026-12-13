@@ -7,6 +7,42 @@
   },
   "videos": [
     {
+      "id": "FQh3pWpePJs",
+      "title": "이게 꿈이라면 갇혀 있을래🎄🦌🛷 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING",
+      "description": "",
+      "publishedAt": "2026-12-12T15:07:23+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/FQh3pWpePJs/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/FQh3pWpePJs/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/FQh3pWpePJs/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=FQh3pWpePJs"
+    },
+    {
+      "id": "zqZTYVF3aRM",
+      "title": "[MIN9YU:ON] '헬렐레 (Helelleh)' Recording & MV Shoot Sketch",
+      "description": "",
+      "publishedAt": "2026-12-12T12:45:55+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/zqZTYVF3aRM/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/zqZTYVF3aRM/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/zqZTYVF3aRM/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=zqZTYVF3aRM"
+    },
+    {
       "id": "eYTT4-RNAoM",
       "title": "흥! 🐾",
       "description": "",

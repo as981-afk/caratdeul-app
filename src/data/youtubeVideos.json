@@ -7,6 +7,24 @@
   },
   "videos": [
     {
+      "id": "zQsRUJcJcCg",
+      "title": "[KUUTE MANTE POP-UP] S.COUPS HAS LANDED 🛸",
+      "description": "",
+      "publishedAt": "2026-12-14T05:00:07+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/zQsRUJcJcCg/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/zQsRUJcJcCg/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/zQsRUJcJcCg/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=zQsRUJcJcCg"
+    },
+    {
       "id": "FQh3pWpePJs",
       "title": "이게 꿈이라면 갇혀 있을래🎄🦌🛷 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING",
       "description": "",

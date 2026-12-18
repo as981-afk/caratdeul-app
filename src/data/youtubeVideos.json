@@ -7,6 +7,24 @@
   },
   "videos": [
     {
+      "id": "LJYg2gew3NA",
+      "title": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson)",
+      "description": "",
+      "publishedAt": "2026-12-18T12:59:59+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/LJYg2gew3NA/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/LJYg2gew3NA/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/LJYg2gew3NA/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=LJYg2gew3NA"
+    },
+    {
       "id": "Ds-iFXNdVuQ",
       "title": "데뷔 12년 차 세븐틴의 속마음 #정답행 #EP5",
       "description": "",

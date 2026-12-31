@@ -7,6 +7,42 @@
   },
   "videos": [
     {
+      "id": "ttYE5lDjFvE",
+      "title": "[INSIDE SEVENTEEN] 준 ‘음악연계획 Season 3’ 비하인드 (JUN “Crush of Music” Season 3 Sketch)",
+      "description": "",
+      "publishedAt": "2026-12-31T12:59:57+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/ttYE5lDjFvE/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/ttYE5lDjFvE/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/ttYE5lDjFvE/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=ttYE5lDjFvE"
+    },
+    {
+      "id": "obLNHx-K_HI",
+      "title": "[HOSHI TAMTAM] 호시 ‘TTEOKBOKKI’ 비하인드 (HOSHI's \"TTEOKBOKKI\" Recording & Video Shoot Sketch)",
+      "description": "",
+      "publishedAt": "2026-12-31T09:14:55+00:00",
+      "duration": {
+        "iso": null,
+        "seconds": null
+      },
+      "thumbnails": {
+        "maxres": null,
+        "high": "https://i.ytimg.com/vi/obLNHx-K_HI/hqdefault.jpg",
+        "medium": "https://i.ytimg.com/vi/obLNHx-K_HI/mqdefault.jpg",
+        "default": "https://i.ytimg.com/vi/obLNHx-K_HI/default.jpg"
+      },
+      "viewCount": null,
+      "url": "https://www.youtube.com/watch?v=obLNHx-K_HI"
+    },
+    {
       "id": "zn01oey-RNE",
       "title": "Goodbye 2026, Hello 2027 ◠‿◠",
       "description": "",
